@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="../HTML/headerfooter.css">
+    <style>
+        .flex-container{
+            width: 98%;
+            height: auto;
+            display: flex;
+            justify-content: space-evenly;
+            background-color: white;
+            border-radius: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <img src="../images/logo.png" class="logo " height="91.36px">
+        <nav class="navbar">
+            <a style="color: whitesmoke;" href="../homepage (5).html">Home</a>
+            <a style="color: whitesmoke;" href="../HTML/Blogpage.html">Blog</a>
+            <a style="color: whitesmoke;" href="../HTML/FinalProductpage.html">Product</a>
+            <a style="color: whitesmoke;" href="../HTML/researchpage.html">Research</a>
+            <a style="color: whitesmoke;" href="../HTML/about_us (1).html">About-us</a>
+            <a style="color: whitesmoke;" href=""><button class="signupbutton">Sign up</button></a>
+        </nav>
+    </header><br><br><br><br><br>
+    <div class="flex-container">
+    <div style="background-color: skyblue; width: 50%; margin: auto;" >
+    <form name="form" onsubmit="validateForm()">
+        First Name:
+        <input type="text" name="FirstName"><br><br>
+        Last Name:
+        <input type="text" name="LastName"><br><br>
+        E-mail:
+        <input type="text" name="email"><br><br>
+        Phone Number:
+        <input type="tel" name="Phone" ><br><br>
+        Password:
+        <input type="password" name="password"><br><br>
+       <p> <input type="submit" value="Submit"></p>
+      </form>
+      
+      <script>
+        function validateForm(){
+            var fname = document.forms ["form"]["FirstName"].value;
+            var lname = document.forms ["form"]["LastName"].value;
+            var email = document.forms ["form"]["email"].value;
+            var password = document.forms ["form"]["password"]
+            if (fname == "" || lname =="" || email=="" || password==""){
+                alert("Field Empty. Please fill your form thoroughly.")
+            }
+            else
+            {
+                alert("Signed in")
+            }
+        }
+      </script>
+    </div></div> <br>
+    <div class="Note">
+        <h1 style="font-size: 45px;">Note:</h1>
+        <p style="font-size: 18px;">"Please complete this form completely and accurately, making sure all required fields are completed with legible handwriting or typed information. Double-check for any errors before submitting."</p><br>
+        <h3 style="font-size: 25px;">Key Points:</h3>
+        <table>
+            <tr><p>1. Completeness: Each relevant field should be filled. </p></tr>
+            <tr><p>2. Accuracy: Lay emphasis on providing accurate information. </p></tr>
+            <tr><p>3. Legibility: If handwriting, please write neatly and legibly. </p></tr>
+            <tr><p>4. Verification: Encourage reviewing the form before submission to catch any mistakes. </p></tr>
+        </table>
+    </div><br><br><hr style="border: 2px solid;">
+      <footer class="container3">
+        <div class="beforeline">
+            <div class="customerservice">
+                <h3>Customer Service</h3><br>
+                <a href=""> All our services </a><br>
+                <a href="">Did you know? </a><br>
+                <a href="">Store locator</a>
+            </div>
+            <div>
+                <h3 class="followus">Follow us on :</h3><br>
+                <br>
+                <a href=""><img class="socialmedia" src="../images/instagram-logo.png" height="35px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/facebook.png" height="35px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/youtube.png" height="38px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/tik-tok.png" height="35px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/twitter.png" height="31px" alt=""></a>
+            </div>
+            <div class="contactus">
+                <h3>Contact us via:</h3><br>
+                <img class="phone" src="call.png" height="30px" alt=""><div class="phoneno">+977 9808085274</div>
+            </div>
+        </div>
+        <div class="forcolor"><hr>
+            <div class="afterline">&copy;2025, Time Direct Watch Co Ltd. All Rights Reserved</div><hr>
+        </div>
+    </footer>
+    
+</body>
+</html>

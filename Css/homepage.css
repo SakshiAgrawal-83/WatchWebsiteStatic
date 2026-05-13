@@ -1,0 +1,320 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    overflow-x: hidden;
+
+}
+
+.header {
+    position: static;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    padding: 0px 65px;
+    margin-top: -11.7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(5, 6, 6);
+    z-index: 2;
+}
+
+.logo {
+    color: goldenrod;
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    position: relative;
+    left: 45px;
+    font-size: 50px;
+}
+
+.navbar a {
+    position: relative;
+    right: 18px;
+    top: 5px;
+    align-items: center;
+    color: rgb(7, 43, 151);
+    text-decoration: none;
+    font-size: 20px;
+    font-family: serif;
+    font-weight: 100px;
+    margin: 0px;
+    padding: 0px 30px;
+}
+
+.signupbutton {
+    font-size: large;
+    position: relative;
+    left: 50px;
+    padding: 5px;
+    background-color: black;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.backgroundvideo {
+    position: absolute;
+    object-fit: cover;
+    width: 100vw;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+.textcontainer {
+    position: relative;
+    bottom: 30px;
+}
+
+.watchname {
+    color: goldenrod;
+    font-size: 50px;
+    padding: 5px 0px;
+}
+
+.quote {
+    color: silver;
+    font-size: 25px;
+    position: relative;
+    left: 7px;
+    font-style: italic;
+}
+
+.container1 {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    background-color: white;
+}
+
+.text1 {
+    position: relative;
+    left: 415px;
+    bottom: -88px;
+    color: black;
+    font-size: 20px;
+}
+
+.favwatch {
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 160px;
+}
+
+.watch1 {
+    border: solid black 2px;
+    padding: 10px;
+}
+
+.watch1img {
+    position: relative;
+    left: 5px;
+}
+
+.watch2 {
+    border: solid black 2px;
+    padding: 10px;
+}
+
+.watch2img {
+    position: relative;
+    left: 55px;
+}
+
+.watch3 {
+    border: solid black 2px;
+    padding: 10px;
+}
+
+.watch3img {
+    position: relative;
+    left: 40px;
+}
+
+.watch4 {
+    border: solid black 2px;
+    padding: 10px;
+}
+
+.watch5 {
+    border: solid white 2px;
+    padding: 15px;
+}
+
+.watch5img {
+    position: relative;
+    left: 7px;
+}
+
+.watch6 {
+    border: solid white 2px;
+    padding: 15px;
+}
+
+.watch6img {
+    position: relative;
+    left: 5px;
+}
+
+.watch7 {
+    border: solid white 2px;
+    padding: 15px;
+}
+
+.watch7img {
+    position: relative;
+    left: 8px;
+}
+
+.watch8 {
+    border: solid white 2px;
+    padding: 15px;
+}
+
+.watch8img {
+    position: relative;
+    left: 18px;
+}
+
+.text3 {
+    text-align: center;
+    padding: 20px;
+    color: black;
+
+}
+
+.text4 {
+    text-align: center;
+    padding: 20px;
+    color: white;
+
+}
+
+.logo img {
+    position: relative;
+    top: 12px;
+    background-color: black;
+}
+
+.container2 {
+    width: 100vw;
+    height: 800px;
+    position: relative;
+    /* Allow it to stack naturally below other containers */
+    background-color: black;
+    /* Slightly different background color */
+    margin-top: 100vh;
+    /* Push it below container1 */
+}
+
+.discovermorebutton1 {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    position: relative;
+    top: 240px;
+}
+
+.discovermorebutton2 {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    position: relative;
+    top: 240px;
+}
+
+.container2 .text2 {
+    position: relative;
+    left: 450px;
+    bottom: -88px;
+    color: white;
+    font-size: 20px;
+}
+
+.beforeline {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-around;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    padding: 30px 0px;
+}
+
+.afterline {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: right;
+    text-align: center;
+    position: relative;
+    top: 0px;
+    right: 40px;
+    color: rgb(12, 8, 8);
+    margin: 0;
+    padding-top: 15px;
+}
+
+.forcolor {
+    width: 100%;
+    height: 25px;
+    background-color: rgb(245, 245, 245);
+    color: white;
+}
+
+.customerservice a {
+    color: black;
+    text-decoration: none;
+}
+
+.followus {
+    position: fixed;
+    left: 105px;
+}
+
+.followus a {
+    color: rgb(4, 2, 2);
+}
+
+.socialmedia {
+    position: relative;
+    bottom: 13px;
+    padding: 0px 5px;
+}
+
+.phone {
+    position: relative;
+    top: 15px;
+    right: 10px;
+}
+
+.phoneno
+{
+    color: black;
+    position: relative;
+    bottom: 20px;
+    left: 15px;
+}

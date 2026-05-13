@@ -1,0 +1,219 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>About Us</title>
+<link rel="stylesheet" href="../HTML/headerfooter.css">
+        <style>
+            p {font-size: 24px; font-family:'Times New Roman', Times, serif ; color:darkslategrey ;text-align:center; width:98% ;}
+            h2{font-size: 40px;}
+            h1{font-size: 50px;}
+            img{border-radius: 60%;}   /*border radius 60% turns image in circle*/
+            a:link{
+                color:green;           /*normal color of link is green*/
+            }
+
+            a:visited{
+                color:black;         /*once the link is visted it turns into black*/
+            }
+            a:hover{
+                 color: blue;        /*when the mouse is on the link it turs into blue*/
+            }
+
+            a:active{
+                 color:red;          /*when the link is active the color changes to red*/
+            }
+            .flex-container{
+                width: auto;
+            height: auto;
+            display: flex;
+            justify-content: space-evenly;
+            background-color: white;
+            border-radius: 40px;
+            }
+            .flex-container > div {
+    margin: 15px;
+    padding: 30px;
+    font-size: medium;
+}
+.flex-box{
+    display: flex;
+   width: auto;
+    height: auto;
+    background-color: white;
+    font-style: oblique;
+    border-radius: 8px;
+    text-decoration: solid;
+    justify-content: center;
+}
+        </style>
+
+    </head>
+    <body style="background-color: white;">
+        <header class="header">
+            <img src="../images/logo.png" class="logo " height="91.36px">
+            <nav class="navbar">
+                <a style="color: whitesmoke;" href="../homepage (5).html">Home</a>
+                <a style="color: whitesmoke;" href="../HTML/Blogpage.html">Blog</a>
+                <a style="color: whitesmoke;" href="../HTML/FinalProductpage.html">Product</a>
+                <a style="color: whitesmoke;" href="../HTML/researchpage.html">Research</a>
+                <a style="color: whitesmoke;" href="../HTML/about_us (1).html">About-us</a>
+                <a style="color: whitesmoke;" href="../JS/form.html"><button class="signupbutton">Sign up</button></a>
+            </nav>
+        </header>
+        <br><br><br><br><br>
+        <h1><center>About Us</center></h1>
+        <center>
+        <div style=" width: 65%;border: 1px solid; text-align: center;">     <!width of division is set to be 60% of the page in center>
+         <!information about company>
+        <p>Time Direct is one of the top watchmaker and one of the most sought-after in the Nepal. It is known for its attention to detail and use of fine materials. 
+            We are committed to offer you a collection for every style and occasion.We take pride in delivering you watchers that will accompany you throughout your 
+            life's most importent moments. At Time Direct, we believe that a watch is not just an accessory but a STATEMENT.    </p>
+
+        <p>We believe in craftsmanship, integrity, and innovation. Every watch is carefully crafted with sustainable materials to make sure our products look good 
+            and do good for the environment. Join us on this journey of timekeeping excellence. Explore our collection and discover the perfect watch that speaks 
+            to you.</p>
+        
+        
+        <span style="Font-size:25px;">&#128274;</span>  <br/> <!symbol for lock>
+        AUTHORISED RETAILER<br/>
+        <span style="Font-size:25px;">&#x1f69a;</span>  <br/>  <! symbol for truck>
+        FREE SHIPPING<br/>
+        <span style="font-size:25px;">&#x1f4e6;</span>  <br/>  <! symbol for parcel>
+        EASY RETURN<br/><br/>
+        
+
+        <h2>Mission</h2>
+            <p style="color: indigo;"> "To  create timepieces that combine precision, innvotion, and timeless design empowering every moment with style."</p>
+            
+        </div>
+        </center>
+        <br/> <br/> <br/>
+        <center>
+        <div style=" width: 70%;">
+        <section>
+           <h2>Meet The Team</h2>
+           <div class="flex-container">
+                <div class="flex-box">
+                    <figure>
+                        <a href= "portfoliomishek.html">   <!inserting image in a table>
+                            <img src="../images/mishek.jpg" alt="Mishek Sambiu Limbu" height="180" width="170"/><br/>
+                            <fig caption> Mishek Sambiu Limbu<br/>
+                                            Team leader    </fig>
+                        </a>
+                    </figure>
+                </div>
+                <div class="flex-box">
+                    <figure>
+                        <a href="shivam.portfolio.html">
+                            <img src="../images/shivam.jpg" alt="Shivam Jaiswal" height="180" width="170"/><br/>
+                            <fig caption> Shivam Jaiswal<br/>
+                                            Team Member    </fig>
+                        </a>
+                    </figure>
+                </div>
+                <div class="flex-box">
+                    <figure>
+                        <a href="sakshi.portfolio.html">
+                            <img src="../images/sakshi.JPG" alt="Sakshi Agrawal" height="170" width="170"/><br/>
+                            <fig caption> Sakshi Agrawal<br/>
+                                            Team Member    </fig>
+                        </a>
+                    </figure>
+                </div>
+                <div class="flex-box">
+                    <figure>
+                        <a href="prakash.portfolio.html">
+                            <img src="../images/Prakash.jpg " alt="Prakash Bista" height="170" width="170"/><br/>
+                            <fig caption> Prakash Bista<br/>
+                                            Team Member    </fig>
+                        </a>
+                    </figure>
+                </div>
+           </div>
+        </section>
+        
+        </center>
+    </div>
+    <br/><br/><br/>
+    <section>
+    <center>
+        <div style=" width: 60%;border: 1px solid;"> 
+        
+           <section>
+           <h2><center>Give Us A Valuable Feedback</center></h2>
+           <div style=" width: 30% ; text-align: left;">
+           
+           
+            <form onsubmit="vadilateForm()" name="Feedback"  style="margin: auto; align-content:center;">
+            First Name:  <br/>
+            <input type="text" name="First Name" placeholder="First Name">
+            <br/><br/>
+            Last Name: <br/>
+            <input type="text" name="Last Name" placeholder="Last Name" >
+            <br/><br/>
+            Email: <br/>
+            <input type="text" name="Email" placeholder="name@domain.com">
+            <br/><br/>
+            Message:
+            <br/>
+            <textarea name="Message" row="50" placeholder="Enter Your Message"></textarea>
+            <br/><br/>
+            <input type ="submit" value="Submit">
+            <br/><br/>
+
+           </form>
+           <script>
+            function vadilateForm(){                                                //function is called when form is submit.
+                var firstname= document.forms["Feedback"] ["First Name"].value;     
+                var lastname= document.forms["Feedback"] ["Last Name"].value;
+                var email= document.forms["Feedback"] ["Email"].value;
+                var message= document.forms["Feedback"] ["Message"].value;
+                
+                if (firstname== "" || lastname=="" || email=="" || message=="" ){    //if the fields have no input then the function will alert a message "Empty fields found.please fill the form."
+                    alert("Empty Fields Found. Please Fill The Form");
+                }
+                else{                                                                 //if all fields are filled then the function will alert a message "thank you for the feedback".
+                    alert("Thank You For The Feedback");
+                }
+
+            }
+           </script>
+           
+           </section>
+       </div>
+       <br/>
+           <br/>
+        </div>
+        </center>
+        <hr style="border: 2px solid;">
+        <footer class="container3">
+            <div class="beforeline">
+                <div class="customerservice">
+                    <h3>Customer Service</h3><br>
+                    <a href=""> All our services </a><br>
+                    <a href="">Did you know? </a><br>
+                    <a href="">Store locator</a>
+                </div>
+                <div>
+                    <h3 class="followus">Follow us on :</h3><br>
+                    <br>
+                    <a href=""><img class="socialmedia" src="../images/instagram-logo.png" height="35px" alt=""></a>
+                    <a href=""><img class="socialmedia" src="../images/facebook.png" height="35px" alt=""></a>
+                    <a href=""><img class="socialmedia" src="../images/youtube.png" height="38px" alt=""></a>
+                    <a href=""><img class="socialmedia" src="../images/tik-tok.png" height="35px" alt=""></a>
+                    <a href=""><img class="socialmedia" src="../images/twitter.png" height="31px" alt=""></a>
+                </div>
+                <div class="contactus">
+                    <h3>Contact us via:</h3><br>
+                    <img class="phone" src="../images/call.png" height="30px" alt=""><div class="phoneno">+977 9808085274</div>
+                </div>
+            </div>
+            <div class="forcolor"><hr>
+                <div class="afterline">&copy;2025, Time Direct Watch Co Ltd. All Rights Reserved</div><hr>
+            </div>
+        </footer>
+    </body>
+</html>

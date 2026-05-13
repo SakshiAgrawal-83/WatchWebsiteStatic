@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog page</title>
+    <link rel="stylesheet" href="../HTML/headerfooter.css">
+    <style>
+        p {
+            font-size: large;                       /* this is for all the paragraph element*/
+        }
+
+        #rol {
+            width: 100%;
+            height: 600px;           /* this is for the image for the big picure of AI*/
+        }
+
+        #one {
+            font-size: 25;
+            width: 600px;            /* this is for paragraph down the introudction to technology topic */
+        }
+
+        #three {
+            width: 700px;
+            height: 400px;                    /* this is for the image part right side of introduction to techonology*/
+            
+        }
+
+        #three:hover {
+            transform: scale(1.05);       /* this is a hover part of image right side of introduction part*/
+        }
+
+        .intro {
+            
+            display: flex;                   /* this part cover image and paragraph part of introduction to technology*/
+            justify-content: space-between;
+            
+        }
+
+        .impactlife {
+            display: flex;                    /* this part cover the image and paragraph down the impact of technology in life*/
+            justify-content: space-between;
+        }
+
+        #four {
+            width: 600px;                     /* this id cover the impact of life paragraph*/
+        }
+
+        #five {
+            width: 700px;                  /* cover the image part down impact of technology in life*/
+            height: 360px;
+            margin-left: 25px;
+        }
+
+        #five:hover
+         {
+         transform: scale(1.1);         /* this gives the hover effect to image*/
+        }
+
+        #six {
+            display: flex;
+            justify-content: space-between;   /* cover the paragraph and images down the impact of technology in watch industry*/
+        }
+
+        #seven {
+            width: 600px;              /*cover the paragraph down impact of technology in watch industry*/
+        }
+
+        #eight {
+            width: 700px;
+            height: 350px;            /* cover the image of impact of technology in watch industry*/
+            padding-right: 20px;
+
+        }
+
+        #eight:hover {
+            transform: scale(1.05);     /* add the hover effect on picture of impact of technology in watch industry*/
+        }
+
+        #ten {
+            width: 1210px;
+            height: 300px;            /* cover the image of down  technological advancment with watch industry topic*/
+        }
+
+        .five {
+            display: flex;            /* cover the image and headlines down the trending topic*/
+        }
+
+        #twenty {
+            width: 248px;           /* covers the samsung image part */
+            height: 186px;
+        }
+
+        #twentyone {                  /* covers the ronaldo showing watch image part*/
+            width: 248px;
+            height: 151px;
+        }
+
+        #twentytwo {
+            width: 248px;           /* covers the image of spacex */
+            height: 170px;
+        }
+
+        #twentythree {
+            width: 248px;              /* covers the image of wildfire part */
+            height: 185px;
+        }
+
+        .one {
+            width: 255px;
+            height: 294px;                       /* cover the headlines part of sumsung and image */
+            background-color: antiquewhite;
+            box-shadow: 2px 2px 5px;
+        }
+
+        .one:hover {
+            transform: scale(1.04);             /* covers the samsung part when curser is moved changes the color */
+            color: rgb(196, 28, 171);
+        }
+
+        .one:active {                      /* when the button is clicked it change the color text of sumsung topic*/
+            color: red;
+        }
+
+        .two {
+            width: 255px;                 /* covers the ronaldo topic part and image*/
+            height: 294px;
+            background-color: antiquewhite;
+            box-shadow: 2px 2px 5px;
+        }
+
+        .two:hover {
+            transform: scale(1.04);        /* when the cursor is move in ronaldo topic show the hower effect*/
+            color: rgb(196, 28, 171);
+        }
+
+        .two:active {                       /* when the button is clicked it will change the color in ronaldo div*/
+            color: red;
+        }
+
+        .three {
+            width: 255px;                      /* cover the headline part and image part of spacex article*/
+            height: 294px;
+            background-color: antiquewhite;
+            box-shadow: 2px 2px 5px;
+        }
+
+        .three:hover {
+            transform: scale(1.04);      /* show the hower effect when the cursur is moved in it*/
+            color: rgb(196, 28, 171);
+        }
+
+        .three:active {             /* when clicked changes the color*/
+            color: red;
+        }
+
+        .four {
+            width: 255px;           /* cover the headlines and image part of wildfire*/
+            height: 294px;
+            background-color: antiquewhite;
+            box-shadow: 2px 2px 5px;
+        }
+
+        .four:hover {
+            transform: scale(1.04);    /* shows the hower effect in wildfire part */
+            color: rgb(196, 28, 171);
+        }
+
+        .four:active {                       /* when clicked changes the color */
+            color: red;
+        }
+
+        .five {
+            height: 80%;                          /* covers the whole article and images part in it*/
+            justify-content: space-between;
+        }
+
+        h4 {
+            padding: 4px;                 /* property of h4 elements */
+            text-decoration: underline;
+        }
+
+        img {
+            padding-left: 4px;        /* covers every image within the html */
+            padding-right: 4px;
+            padding-bottom: 8px;
+        }
+
+        hr {
+            height: 2px;                  /* line that seperate two topics in this html */
+            background-color: brown;
+            box-shadow: 2px 2px 5px;
+        }
+
+        h2 {
+            text-decoration: underline;         /*property of h2 element*/
+            text-shadow: 0.25px 0.25px 0.8px;
+        }
+
+        .fourty {
+            display: flex;                    /* covers all images down side of technological advancement along with watch industry */
+            height: 220px;
+            justify-content: space-between;
+        }
+
+        #ten {
+            width: 210px;
+            height: 160px;           /* cover the image of pocket watch */
+            padding: 7px;
+        }
+
+        #eleven {                        /* cover the image of WristWatch */
+            width: 210px;
+            height: 160px;
+            padding: 7px;
+
+        }
+
+        #twelve {
+            width: 210px;               /* cover the image of quartz wath */
+            height: 160px;
+            padding: 7px;
+        }
+
+        #thirteen {
+            width: 210px;          /*cover the image of digital watch */
+            height: 160px;
+            padding: 7px;
+        }
+
+        #fourteen {
+            width: 210px;           /* div which has smartwatch in it */
+            height: 160px;
+            padding: 7px;
+        }
+
+        .ten {
+            width: 240px;        /* div inside image and figcaption of pocketwatch */
+            height: 200px;
+            background-color: antiquewhite;
+            box-shadow: 3px 3px 4px;
+        }
+
+        .ten:hover {
+            transform: scale(1.03);              /* add a hover effect in pocket watch */
+        }
+
+        .eleven {
+            width: 230px;                     /* div inside image and figcaption of wristwatch */
+            height: 200px;
+            background-color: antiquewhite;
+            box-shadow: 3px 3px 4px;
+        }
+
+        .eleven:hover {               /* show the hover effect on whole wristwatch and figcaption */
+            transform: scale(1.03);
+        }
+
+        .twelve {                  
+            width: 230px;                       /* div inside image and figcaption in quarts watch */
+            height: 200px;
+            background-color: antiquewhite;
+            box-shadow: 3px 3px 4px;
+        }
+
+        .twelve:hover {          /* will show the hover effect on whole pic and figcaption on quartz watch */
+            transform: scale(1.03);
+        }
+
+        .thirteen {
+            width: 230px;              /* div inside the image and figcaption of digital watch */
+            height: 200px;
+            background-color: antiquewhite;
+            box-shadow: 3px 3px 4px;
+        }
+
+        .thirteen:hover {               /* add the hover effect of div of digital watch */
+            transform: scale(1.03);
+        }
+
+        .fourteen {
+            width: 230px;                     /* div inside image and figcaption of smartwatch */
+            height: 200px;
+            background-color: antiquewhite;
+            box-shadow: 3px 3px 4px;
+        }
+
+        .fourteen:hover {                 /* add the hover effect in whole div of smartwatch */     
+            transform: scale(1.03);
+        }
+
+        figcaption {                           /* include all figcaption in html */
+            text-decoration: underline;
+            font-style: italic;
+            text-align: center;
+        }
+        b:active{                  /* property that is bold when clicked change the color to red */
+            color:red;
+        }
+        #fifty:hover
+        {                                 /* add a hover effect on trending news topic */
+            color: blue;
+        }
+        fieldset {
+            background-color: #fff;         /* will add a background-color to fieldset which cover the whole page in my html */
+        }
+        .flex-image{
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="../images/logo.png" class="logo " height="91.36px">
+        <nav class="navbar">
+            <a style="color: whitesmoke;" href="../homepage (5).html">Home</a>
+            <a style="color: whitesmoke;" href="../HTML/Blogpage.html">Blog</a>
+            <a style="color: whitesmoke;" href="../HTML/FinalProductpage.html">Product</a>
+            <a style="color: whitesmoke;" href="../HTML/researchpage.html">Research</a>
+            <a style="color: whitesmoke;" href="../HTML/about_us (1).html">About-us</a>
+            <a style="color: whitesmoke;" href="../JS/form.html"><button class="signupbutton">Sign up</button></a>
+        </nav>
+    </header>
+    <fieldset>
+        <header>
+
+        </header>
+        <div class="flex-image">
+            <img src="../images/aia.jpg" alt="Picture that describe techonology" id="rol" width="100%">
+        </div>
+        <br>
+        <span>
+            <h2><u><a href="extra.html#newpage" target="_main" id="fifty" alt="next page"><b>Trending News</b></a></u></h2>
+        </span>
+        <hr>
+        <br>
+        <div class="five">
+            <div class="one">
+                <h4>Samsung has get a lot of hype for AI features.<a href="extra.html#box1" target="_main"> Read
+                        more</a></h4>
+                <br>
+                <img src="../images/samsung2.jpeg" id="twenty" alt="picture of samasung with note pen" />
+            </div>
+            <div class="two">
+                <h4>Popular Footballer Cristiano Ronaldo has shared his picture in instagram wearing Jacob & co watch.<a
+                        href="extra.html#box2" target="_main"> Read more</a></h4>
+                <br>
+                <img src="../images/Christiano-Ronaldo-Jacob-Co.jpg" id="twentyone" alt="ronaldo wearing watch" />
+            </div>
+            <div class="three">
+                <h4>Starship has delay the rocket test by one day because of the weather.<a href="extra.html#box3"
+                        target="_main"> Read more</a></h4>
+                <br>
+                <img src="../images/spacexnew.jpeg" id="twentytwo" alt="image of rocket" />
+            </div>
+            <div class="four">
+                <h4>California covered in Wilddfire.<a href="extra.html#box4" target="_main"> Read more</a></h4>
+                <br>
+                <img src="../images/californiafire.jpeg" id="twentythree" alt="fire in California" />
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <h2 id="heading2">Introduction To Technology.</h2>
+        <br>
+        <div class="intro">
+            <div>
+                <p id="one">Applying scientific knowledge is essential for solving problems and improving people's quality of life.
+                    <br><br>
+                    Ever since the beginning of human society, technology has existed. In the past, people used wood and stone implements for hunting and to protect themselves from untamed animals. The fire was necessary for defense and warmth. These days, we can grow crops in fields and store them for use as needed. From primitive stone implements to the advanced agricultural machinery of today, human evolution has advanced. To communicate, watch films, play online games, and engage in other types of entertainment, technology is essential to civilization. Technology plays a key role in medical processes like organ transplants, surgery, and X-rays. It is frequently used for online learning in education. Transportation, education, healthcare, entertainment, and space exploration are just a few of the industries that use technology. We use computers and cell phones for many purposes these days, including keeping track of documents, making purchases, and monitoring the weather.
+            </div>
+            <div>
+                <img src="../images/wtech.jpg" id="three" />
+            </div>
+        
+        </div>
+        <br>
+        <hr>
+        <br>
+        <h2 id="heading3">Impact Of Technology In Life :</h2>
+        <br><br>
+        <div class="impactlife">
+            <div>
+                <img src="../images/imtech.jpg" id="five" alt="image of watch" />
+            </div>
+            <div>
+                <p id="four">Prior to smartphones, individuals would send letters, which could take several days to reach their destination based on distance. However, with advancements in technology such as smartphones and computers, we can now communicate instantly. There is no longer a need to carry cash for transactions, as one can easily make payments online using a smartphone. Shopping has also evolved; instead of going out, you can conveniently purchase products online and handle payments electronically. 
+                    <br><br>
+                    In the realm of education, if students and teachers are unable to attend school or college, they can conduct classes online. Furthermore, if students have questions, they can quickly look them up online or access educational videos on YouTube. The entertainment sector has also expanded dramatically, offering numerous options like streaming videos on platforms such as Netflix and Spotify, along with playing both online and offline video games.
+                </p>
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <h2>Impact Of Technology In Watch Industry :</h2>
+        <br><br>
+        <div id="six">
+            <div>
+                <p id="seven">A decade ago, we used to wear a watch which is different from the watches we are using today. The watch we used to wear in earlier days was simple and digital watches only used to show time, but in today's world digital watches come with many features like alarm, call & message features, calculator, heart rate monitoring, etc. And to make the watch more valuable they use advanced material for the durability of the watches. If you also don't like the watch wallpaper, you can change the wallpaper only.
+                    <br><br>
+                    Technology helped them by their side and made selling watches online hassle-free. Digital marketing became easier as they collaborated with several social media influencers to promote their product to their target audience as ambassadors of their brand.
+                </p>
+            </div>
+            <div>
+                <img src="../images/watch collection.jpg" id="eight" alt="collection of watches" />
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <h2>Technological Advancement Along With Watch Industry :</h2>
+        <br><br>
+        <div>
+            <div class="fourty">
+                <div class="ten">
+                    <img src="../images/mechanical.jpeg" id="ten" alt="first pocket watches" />
+                    <br>
+                    <figcaption>Pocket Watch</figcaption>
+                </div>
+                <div class="eleven">
+                    <img src="../images/mechanical 2 (1).webp" id="eleven" alt="first wristwatch" />
+                    <br>
+                    <figcaption>WristWatch</figcaption>
+                </div>
+                <div class="twelve">
+                    <img src="../images/quartz.jpeg" id="twelve" alt="quartz watch" />
+                    <br>
+                    <figcaption>Quartz Watch</figcaption>
+                </div>
+                <div class="thirteen">
+                    <img src="../images/7.png" id="thirteen" alt="digital watch" />
+                    <br>
+                    <figcaption>Digital Watch</figcaption>
+                </div>
+                <div class="fourteen">
+                    <img src="../images/smartwatch.jpeg" id="fourteen" alt="smartwatch" />
+                    <br>
+                    <figcaption>SmartWatch</figcaption>
+                </div>
+            </div>
+            <br>
+            <p>In the early 1900s, individuals, particularly those in the military, commonly carried pocket watches for easy timekeeping; eventually, this shifted to wristwatches, which were lighter and more convenient than pocket watches. These watches operate using spring-driven mechanisms for time regulation. This time frame is referred to as the mechanical era.
+                <br><br>
+                In the 1960s, quartz watches became very popular which uses a battery-powered quartz crystal to maintain accuracy. A quartz watch is more accurate and less expensive than the mechanical watch.
+                <br><br>
+                During the 1970s, digital watches began to gain popularity, utilizing LCD or LED screens to display the time. The quartz watch includes features such as alarms and calculators; in addition to these, it offers advanced functionalities like a barometer and thermometer.
+
+                <br><br>
+                In 2010, smartwatches gained immense popularity, prompting major companies such as Apple, Samsung, Garmin, and Huawei to enter the fray. They rolled out additional features like health tracking, notifications, and wireless connectivity, among others. Several devices are now being developed with options for wireless and solar-powered charging.
+            </p>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <h2>Conclusion :</h2>
+        <br>
+        <div>
+            <p>
+                It can be said that a tool as straightforward as a watch, designed to indicate time, can significantly influence human life. Before the invention of the watch, people relied on the position of the sun's shadows to tell time, which was never particularly precise. The creation of the watch has become a testament to humanity's remarkable capabilities. While it was originally meant to track time, advancements in engineering and technology have transformed the watch into a device for wireless communication, health monitoring, and more.<br><br>
+                Technology not only has positive effects, but its misuse can prove to be quite perilous. For instance, if you lack knowledge about how to properly use a technology, your data privacy may be compromised. A significant portion of human trafficking is occurring due to the exploitation of technology. It's crucial to protect yourself from unreliable sites and to refrain from sharing your information on any social media or websites that you do not trust. Nevertheless, technology has profoundly influenced our society. I am eager to see what the future holds for the watch industry.
+            </p>
+        </div>
+        <br>
+        <hr>
+    </fieldset>
+    <footer class="container3">
+        <div class="beforeline">
+            <div class="customerservice">
+                <h3>Customer Service</h3><br>
+                <a href=""> All our services </a><br>
+                <a href="">Did you know? </a><br>
+                <a href="">Store locator</a>
+            </div>
+            <div>
+                <h3 class="followus">Follow us on :</h3><br>
+                <br>
+                <a href=""><img class="socialmedia" src="../images/instagram-logo.png" height="35px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/facebook.png" height="35px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/youtube.png" height="38px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/tik-tok.png" height="35px" alt=""></a>
+                <a href=""><img class="socialmedia" src="../images/twitter.png" height="31px" alt=""></a>
+            </div>
+            <div class="contactus">
+                <h3>Contact us via:</h3><br>
+                <img class="phone" src="../images/call.png" height="30px" alt=""><div class="phoneno">+977 9808085274</div>
+            </div>
+        </div>
+        <div class="forcolor"><hr>
+            <div class="afterline">&copy;2025, Time Direct Watch Co Ltd. All Rights Reserved</div><hr>
+        </div>
+    </footer>
+</body>
+</html>
